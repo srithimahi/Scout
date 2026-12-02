@@ -1,0 +1,3 @@
+C:/Srithika/Projects/scout/build/CMakeFiles/scout.dir
+C:/Srithika/Projects/scout/build/CMakeFiles/edit_cache.dir
+C:/Srithika/Projects/scout/build/CMakeFiles/rebuild_cache.dir
